@@ -1,0 +1,430 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{BB29C6E0-4340-4CC3-AED7-6161D67434A2}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>E_Space_Solution_Azmi_Ahamed</RootNamespace>
+    <AssemblyName>E-Space Solution Azmi Ahamed</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>icons8-rocket-64.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup>
+    <Reference Include="ComponentFactory.Krypton.Docking">
+      <HintPath>C:\Users\MSI\Downloads\Krypton-master\Krypton-master\Bin\ComponentFactory.Krypton.Docking.dll</HintPath>
+    </Reference>
+    <Reference Include="ComponentFactory.Krypton.Toolkit">
+      <HintPath>C:\Users\MSI\Downloads\Krypton-master\Krypton-master\Bin\ComponentFactory.Krypton.Toolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="Krypton.Toolkit, Version=90.24.11.317, Culture=neutral, PublicKeyToken=a87e673e9ecb6e8e, processorArchitecture=MSIL">
+      <HintPath>packages\Krypton.Toolkit.90.24.11.317\lib\net472\Krypton.Toolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin Dashboard.Designer.cs">
+      <DependentUpon>Admin Dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Colonist Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Colonist Dashboard.Designer.cs">
+      <DependentUpon>Colonist Dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Colonist Sign Up For Admin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Colonist Sign Up For Admin.Designer.cs">
+      <DependentUpon>Colonist Sign Up For Admin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Colony House Management for admin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Colony House Management for admin.Designer.cs">
+      <DependentUpon>Colony House Management for admin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Colony House Management For Colonists.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Colony House Management For Colonists.Designer.cs">
+      <DependentUpon>Colony House Management For Colonists.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dependent Management for admin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dependent Management for admin.Designer.cs">
+      <DependentUpon>Dependent Management for admin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dependent Management for Colonist.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dependent Management for Colonist.Designer.cs">
+      <DependentUpon>Dependent Management for Colonist.cs</DependentUpon>
+    </Compile>
+    <Compile Include="E-Jet Management for Admin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="E-Jet Management for Admin.Designer.cs">
+      <DependentUpon>E-Jet Management for Admin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="E-Jet Management for Pilot.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="E-Jet Management for Pilot.Designer.cs">
+      <DependentUpon>E-Jet Management for Pilot.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Job Assignment Details for Admin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Job Assignment Details for Admin.Designer.cs">
+      <DependentUpon>Job Assignment Details for Admin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Job Assignment Details for Colonist.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Job Assignment Details for Colonist.Designer.cs">
+      <DependentUpon>Job Assignment Details for Colonist.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Jobs Management For Admin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Jobs Management For Admin.Designer.cs">
+      <DependentUpon>Jobs Management For Admin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Jobs Mangement for Colonist.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Jobs Mangement for Colonist.Designer.cs">
+      <DependentUpon>Jobs Mangement for Colonist.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Loading Page.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Loading Page.Designer.cs">
+      <DependentUpon>Loading Page.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login Form For Admin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login Form For Admin.Designer.cs">
+      <DependentUpon>Login Form For Admin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login Form For Colonist.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login Form For Colonist.Designer.cs">
+      <DependentUpon>Login Form For Colonist.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login Form For Pilot.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login Form For Pilot.Designer.cs">
+      <DependentUpon>Login Form For Pilot.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login Selection Page.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login Selection Page.Designer.cs">
+      <DependentUpon>Login Selection Page.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Colonist Sign Up.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Colonist Sign Up.Designer.cs">
+      <DependentUpon>Colonist Sign Up.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pilot Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pilot Dashboard.Designer.cs">
+      <DependentUpon>Pilot Dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pilot Sign Up For admin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pilot Sign Up For admin.Designer.cs">
+      <DependentUpon>Pilot Sign Up For admin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pilot Sign Up.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pilot Sign Up.Designer.cs">
+      <DependentUpon>Pilot Sign Up.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Trip Management for Colonist.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Trip Management for Colonist.Designer.cs">
+      <DependentUpon>Trip Management for Colonist.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Trips Management For Admin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Trips Management For Admin.Designer.cs">
+      <DependentUpon>Trips Management For Admin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Trips Management for Pilot.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Trips Management for Pilot.Designer.cs">
+      <DependentUpon>Trips Management for Pilot.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Admin Dashboard.resx">
+      <DependentUpon>Admin Dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Colonist Dashboard.resx">
+      <DependentUpon>Colonist Dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Colonist Sign Up For Admin.resx">
+      <DependentUpon>Colonist Sign Up For Admin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Colony House Management for admin.resx">
+      <DependentUpon>Colony House Management for admin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Colony House Management For Colonists.resx">
+      <DependentUpon>Colony House Management For Colonists.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dependent Management for admin.resx">
+      <DependentUpon>Dependent Management for admin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dependent Management for Colonist.resx">
+      <DependentUpon>Dependent Management for Colonist.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="E-Jet Management for Admin.resx">
+      <DependentUpon>E-Jet Management for Admin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="E-Jet Management for Pilot.resx">
+      <DependentUpon>E-Jet Management for Pilot.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Job Assignment Details for Admin.resx">
+      <DependentUpon>Job Assignment Details for Admin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Job Assignment Details for Colonist.resx">
+      <DependentUpon>Job Assignment Details for Colonist.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Jobs Management For Admin.resx">
+      <DependentUpon>Jobs Management For Admin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Jobs Mangement for Colonist.resx">
+      <DependentUpon>Jobs Mangement for Colonist.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Loading Page.resx">
+      <DependentUpon>Loading Page.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login Form For Admin.resx">
+      <DependentUpon>Login Form For Admin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login Form For Colonist.resx">
+      <DependentUpon>Login Form For Colonist.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login Form For Pilot.resx">
+      <DependentUpon>Login Form For Pilot.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login Selection Page.resx">
+      <DependentUpon>Login Selection Page.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Colonist Sign Up.resx">
+      <DependentUpon>Colonist Sign Up.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pilot Dashboard.resx">
+      <DependentUpon>Pilot Dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pilot Sign Up For admin.resx">
+      <DependentUpon>Pilot Sign Up For admin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pilot Sign Up.resx">
+      <DependentUpon>Pilot Sign Up.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Trip Management for Colonist.resx">
+      <DependentUpon>Trip Management for Colonist.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Trips Management For Admin.resx">
+      <DependentUpon>Trips Management For Admin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Trips Management for Pilot.resx">
+      <DependentUpon>Trips Management for Pilot.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\psd_blast_off_rocket_isolated_on_background_1_-removebg-preview %281%29 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\view-astronaut-spacesuit-snowboarding-moon %281%29 %281%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\model-wearing-space-suit %281%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\control-table-spacecraft-from-inside %281%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back-button.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back-button %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back-button %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back-button %283%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back-button %284%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\visual.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hidden %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\invisible.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fantasy-house-moon-illustration %281%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\2510044 %281%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\control-table-spacecraft-from-inside %281%291.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\view-astronaut-spacesuit-snowboarding-moon %281%29 %281%291.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\www.aiscribbles.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\retro-futuristic-space-travel_23-2151837623.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\view-3d-space-rocket-model_23-2151113277.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\choice-worker-concept_23-2148621782.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\jobs-background-design_1200-196.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tiny-people-searching-business-opportunities_74855-19928.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\visual1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\visual2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-search-64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\case-study_5738574 %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-search-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\case-study_5738574 %282%291.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-close-16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-close-161.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-maximize-16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-multiply-16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-minimize-16 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-close-16 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-close-16 %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-minimize-16 %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-maximize-16 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="icons8-rocket-64.ico" />
+    <Content Include="icons8-rocket-64.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
